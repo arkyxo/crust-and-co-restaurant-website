@@ -49,10 +49,6 @@ payment processing, or reservation functionality.
 All restaurant details, menu prices, and business
 information are fictional and intended for academic use.
 
-## Author
-
-GitHub: https://github.com/arkyxo
-
 ## License
 
 Created for educational purposes.
